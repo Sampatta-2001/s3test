@@ -6,7 +6,7 @@ pipeline {
 
         AWS_DEFAULT_REGION = 'eu-central-1'
 
-        S3_BUCKET = 'testsam2'
+        S3_BUCKET = 'testsam2001'
 
         S3_FILE = 's3://testnallangi1234/test/Screenshot 2024-08-09 070625.png'
 
